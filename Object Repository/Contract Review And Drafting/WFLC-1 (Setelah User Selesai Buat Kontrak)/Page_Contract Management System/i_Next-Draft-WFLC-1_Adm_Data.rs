@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_Next-Draft-WFLC-1_Adm_Data</name>
+   <tag></tag>
+   <elementGuidId>d4616197-e42f-4a72-9cad-8367f2c75342</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//form[@id='formDataAdministrasi']/div[9]/button[2]/i</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>i.fa.fa-chevron-circle-right</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot; Next&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>683c5f74-7c47-4450-8508-23d08a3b7adc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>fa fa-chevron-circle-right</value>
+      <webElementGuid>974a1ed7-1f37-43e5-a283-1a57687941de</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;formDataAdministrasi&quot;)/div[@class=&quot;text-end mt-3&quot;]/button[@class=&quot;btn btn-success btn-sm btnForm nextBtn fw-bold&quot;]/i[@class=&quot;fa fa-chevron-circle-right&quot;]</value>
+      <webElementGuid>a01657ef-c270-405d-b462-d709b3768e65</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//form[@id='formDataAdministrasi']/div[9]/button[2]/i</value>
+      <webElementGuid>a4c490b0-0b38-4261-b3dd-a7dc761b2baf</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//button[2]/i</value>
+      <webElementGuid>bfdb98d6-6189-42ee-877d-9e0d29f17b0a</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_Done_Create-Contract</name>
+   <tag></tag>
+   <elementGuidId>0bb595c9-a6cf-48bc-bf1e-8ddac7b774de</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='card-5']/div[2]/div/button/i</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#card-5 > div.d-flex.justify-content-between > div > button.btn.btn-success.btnForm.nextBtn.fw-bold > i.fa.fa-check</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot; Done&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>75cf7ea2-bd07-478e-b081-cc11dab7249e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>fa fa-check</value>
+      <webElementGuid>5c0c80b1-dc49-4a25-9a07-93004904bda1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;card-5&quot;)/div[@class=&quot;d-flex justify-content-between&quot;]/div[1]/button[@class=&quot;btn btn-success btnForm nextBtn fw-bold&quot;]/i[@class=&quot;fa fa-check&quot;]</value>
+      <webElementGuid>4fe27885-21e9-42dc-acc4-e7507427ac01</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='card-5']/div[2]/div/button/i</value>
+      <webElementGuid>a1831338-a1c7-40f8-9318-26639a8b7dd1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[6]/div[2]/div/button/i</value>
+      <webElementGuid>73f704a4-8dcd-4e2f-9017-510ae105acb5</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

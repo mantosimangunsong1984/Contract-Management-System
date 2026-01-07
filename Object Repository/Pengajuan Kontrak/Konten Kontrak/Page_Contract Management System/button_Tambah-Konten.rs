@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Tambah-Konten</name>
+   <tag></tag>
+   <elementGuidId>4f6c1a85-cfb9-4885-9ed8-f298370098a0</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#addContentAddon</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@id='addContentAddon']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot; Tambah Konten&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>14c5b9f4-609c-4594-8c08-7a6487ccdba8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn btn-sm btn-success fw-bold</value>
+      <webElementGuid>ce4b4a48-a058-430e-9924-1c9d4741c5a8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>addContentAddon</value>
+      <webElementGuid>862d9067-38e8-49f8-b9f5-f5d33fc8ab51</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>cc0e323e-a89d-4ecc-b085-c0f418af965a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>onclick</name>
+      <type>Main</type>
+      <value>showModalAddOtherContent()</value>
+      <webElementGuid>4bebc129-cf20-47e7-9d29-2d4dff24cb6c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+             Tambah Konten
+        </value>
+      <webElementGuid>fbd55e35-c27d-4a42-ada4-60475f1ebf2a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;addContentAddon&quot;)</value>
+      <webElementGuid>3f8d955b-f8fe-4652-abf8-58af3bcf1818</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//button[@id='addContentAddon']</value>
+      <webElementGuid>65f250d2-cbb8-4ba5-b4f3-6f3e179927b8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//form[@id='formKontenKontrak']/div[3]/button</value>
+      <webElementGuid>84474bbc-4288-4857-ad6c-582493483b7e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Konten Lain'])[1]/following::button[1]</value>
+      <webElementGuid>e2ad57d3-dc89-4598-ad3d-7d8077e494b7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Spesifikasi Barang / Jasa'])[1]/following::button[8]</value>
+      <webElementGuid>ac14a7a9-ff06-4ca3-a3b4-b39deeacffda</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Tambah Konten']/parent::*</value>
+      <webElementGuid>553c4861-c5e9-47da-89ec-61731e292d11</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//form/div[3]/button</value>
+      <webElementGuid>c1fe8d8b-fa72-413b-ab75-ec79db68da53</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@id = 'addContentAddon' and @type = 'button' and (text() = '
+             Tambah Konten
+        ' or . = '
+             Tambah Konten
+        ')]</value>
+      <webElementGuid>a28622e4-636d-4509-8b3d-a2e687fafbff</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Lead Time Contract Request</name>
+   <tag></tag>
+   <elementGuidId>5a0fa79e-7892-4864-82bc-54a766b2aefa</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>span.badge.border.border-2.border-success.text-success.fs-6.px-3.py-2</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='dashboard-content']/div/div/div/div/div/div/div/span[2]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Days&quot;s >> nth=0</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>7e0ac6a0-2fcd-4e5f-b566-ea36ebb8f563</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>badge border border-2 border-success text-success fs-6 px-3 py-2</value>
+      <webElementGuid>daf40a3c-afcf-4a8d-8dde-c3034cb5e869</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Days</value>
+      <webElementGuid>c6edede9-9d49-450c-b824-31ac152452c7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;dashboard-content&quot;)/div[@class=&quot;row g-3 mb-4&quot;]/div[@class=&quot;col-lg-7 col-md-12&quot;]/div[@class=&quot;row g-3&quot;]/div[@class=&quot;col-sm-6&quot;]/div[@class=&quot;card card-link mb-0 h-100&quot;]/div[@class=&quot;card-body border-custom shadow-sm rounded d-flex flex-column&quot;]/div[@class=&quot;d-flex align-items-center mb-2&quot;]/span[@class=&quot;badge border border-2 border-success text-success fs-6 px-3 py-2&quot;]</value>
+      <webElementGuid>06f151b9-618d-4541-bc78-881f9e2e2946</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='dashboard-content']/div/div/div/div/div/div/div/span[2]</value>
+      <webElementGuid>726800e0-fd6e-41c5-9e94-9489e141ba5b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Lead Time Contract Request'])[1]/following::span[2]</value>
+      <webElementGuid>47fd1476-edd7-46bf-a994-b058a1e7e968</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Filter'])[1]/following::span[2]</value>
+      <webElementGuid>1ecee939-1b72-4bdd-8196-711f3b7a8bc4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Request Date'])[1]/preceding::span[1]</value>
+      <webElementGuid>3eb2f5a0-5ded-47e2-9686-476d3b44ee19</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Contract Signed Date'])[1]/preceding::span[1]</value>
+      <webElementGuid>7a55b70a-35f7-411b-93be-a69fb43abd71</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Days']/parent::*</value>
+      <webElementGuid>9fd6eadd-ae64-4b27-b332-baf52b6739ab</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div/span[2]</value>
+      <webElementGuid>3aa8bc62-65b4-4767-9386-f258e603909d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'Days' or . = 'Days')]</value>
+      <webElementGuid>ec1d061c-18d2-43b8-ab3c-dcc56d4fcb72</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

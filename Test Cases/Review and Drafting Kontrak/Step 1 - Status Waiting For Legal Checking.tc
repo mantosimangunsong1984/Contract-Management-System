@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Step 1 - Status Waiting For Legal Checking</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f5d0260f-eebc-40be-89f6-0458aea3baae</testCaseGuid>
+</TestCaseEntity>

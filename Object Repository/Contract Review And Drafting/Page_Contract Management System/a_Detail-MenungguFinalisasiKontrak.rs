@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Detail-MenungguFinalisasiKontrak</name>
+   <tag></tag>
+   <elementGuidId>35c75a70-36cd-4610-851a-0d6081f4b5bc</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//table[@id='tableKontrak']/tbody/tr[10]/td[10]/a</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=row[name=&quot;10 - Permohonan Pengolahan Sumber Daya PO 07-10-2025 08-11-2025 Kelola Sarana Jaya PT Aria Guma  Menunggu Finalisasi Kontrak  Detail&quot;i] >> internal:role=link</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>ddc3d278-0a8c-4503-8d90-d54c8b20c4e6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn btn-info btn-sm fw-bold w-100</value>
+      <webElementGuid>e6ae47fb-cf67-4d49-87b8-b30aecc6bae3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>https://dev-lms.mmsgroup.co.id/cms/review-drafting-kontrak/drafting-kontrak/0199bdfc-b885-7200-a8a4-b1b162ca399e</value>
+      <webElementGuid>98c2cad0-f22a-4c44-b9dd-b4523e19b9a1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                         Detail
+                    </value>
+      <webElementGuid>d0d6199a-54d7-4b88-ae0b-1f664ad4362b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;tableKontrak&quot;)/tbody[1]/tr[@class=&quot;even&quot;]/td[@class=&quot;text-center&quot;]/a[@class=&quot;btn btn-info btn-sm fw-bold w-100&quot;]</value>
+      <webElementGuid>f4c56447-e745-457b-8193-cf092d7da227</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//table[@id='tableKontrak']/tbody/tr[10]/td[10]/a</value>
+      <webElementGuid>4d8431c0-a375-495c-b231-06d65bd140b2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='PT Aria Guma'])[4]/following::a[1]</value>
+      <webElementGuid>00071600-e801-4ce0-907a-674fcfbb196c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='List data 1 to 10 from 10 total data.'])[1]/preceding::a[1]</value>
+      <webElementGuid>ba9a73ef-8fad-47ad-b14d-c795c14668e6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Prev'])[1]/preceding::a[1]</value>
+      <webElementGuid>08ec114f-15cb-49d3-8b05-d6813e3a325a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>//a[contains(@href, 'https://dev-lms.mmsgroup.co.id/cms/review-drafting-kontrak/drafting-kontrak/0199bdfc-b885-7200-a8a4-b1b162ca399e')]</value>
+      <webElementGuid>54a236c1-70c1-4ce2-952f-ce78bb297bc4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//tr[10]/td[10]/a</value>
+      <webElementGuid>9aacba4e-b216-4688-9143-ad07cb430783</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = 'https://dev-lms.mmsgroup.co.id/cms/review-drafting-kontrak/drafting-kontrak/0199bdfc-b885-7200-a8a4-b1b162ca399e' and (text() = '
+                         Detail
+                    ' or . = '
+                         Detail
+                    ')]</value>
+      <webElementGuid>6c80bb99-a6a1-453d-9c3f-02747f63a201</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

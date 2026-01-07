@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_LeadTimeDraftKontrak</name>
+   <tag></tag>
+   <elementGuidId>704f375e-c24d-4c71-84f5-2d8f4388f634</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='dashboard-content']/div/div/div/div[2]/div/div/div</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;1 hari&quot;i >> nth=0</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>8a4a9acb-14da-4bec-aaa1-d50a370698fb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>d-flex align-items-center mb-2 mt-auto</value>
+      <webElementGuid>d14d948d-88b8-47c8-b716-061fbbf9f893</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                                                1
+                                                hari
+                                            </value>
+      <webElementGuid>81cb40e4-2b9f-4254-81ba-497ef19efc47</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;dashboard-content&quot;)/div[@class=&quot;row g-3 mb-4&quot;]/div[@class=&quot;col-lg-7 col-md-12&quot;]/div[@class=&quot;row g-3&quot;]/div[@class=&quot;col-sm-6&quot;]/div[@class=&quot;card card-link mb-0 h-100&quot;]/div[@class=&quot;card-body border-custom rounded-3 d-flex flex-column&quot;]/div[@class=&quot;d-flex align-items-center mb-2 mt-auto&quot;]</value>
+      <webElementGuid>32af7863-4729-4472-a805-612dfada9b21</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='dashboard-content']/div/div/div/div[2]/div/div/div</value>
+      <webElementGuid>34ef3d8f-758c-4f04-9615-3d86c133dacc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Lead Time Draft Kontrak'])[1]/following::div[1]</value>
+      <webElementGuid>394a2270-92ee-40a3-a14e-358b5fc9c7e7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Tgl Kontrak'])[1]/following::div[4]</value>
+      <webElementGuid>4a75016e-e49e-4b0c-99d2-52909fd457a9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Tgl Dokumen lengkap diterima Legal'])[1]/preceding::div[1]</value>
+      <webElementGuid>b952e830-9eb2-473e-a589-510378813a5a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div[2]/div/div/div/div[2]/div/div/div</value>
+      <webElementGuid>fd3c4c66-3ffc-4e1d-91d3-a8f21c28e8a7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = '
+                                                1
+                                                hari
+                                            ' or . = '
+                                                1
+                                                hari
+                                            ')]</value>
+      <webElementGuid>d5a62d84-af42-41cb-8c6b-eb07eccaa034</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

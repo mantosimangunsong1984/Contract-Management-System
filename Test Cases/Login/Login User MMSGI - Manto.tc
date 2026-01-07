@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Login User MMSGI - Manto</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>59a15e05-e990-4fdf-8df0-7f5d5e41a5b1</testCaseGuid>
+</TestCaseEntity>

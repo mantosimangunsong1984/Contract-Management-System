@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Step 5 - Status Menunggu Konfirmasi Draft Oleh Legal</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>df45ae50-c0a7-40d1-88f1-7283959215fe</testCaseGuid>
+</TestCaseEntity>

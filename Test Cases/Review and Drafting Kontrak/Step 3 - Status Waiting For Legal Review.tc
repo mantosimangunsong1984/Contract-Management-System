@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Step 3 - Status Waiting For Legal Review</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0dca5799-16e1-46fd-83c5-9dce2b1c6987</testCaseGuid>
+</TestCaseEntity>

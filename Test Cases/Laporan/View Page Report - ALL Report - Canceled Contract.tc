@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>View Page Report - ALL Report - Canceled Contract</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e64183ff-e82b-44e6-b6b2-94e15cc37897</testCaseGuid>
+</TestCaseEntity>

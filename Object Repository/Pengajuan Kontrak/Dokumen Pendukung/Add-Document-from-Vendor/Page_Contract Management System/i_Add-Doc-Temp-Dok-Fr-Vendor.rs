@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_Add-Doc-Temp-Dok-Fr-Vendor</name>
+   <tag></tag>
+   <elementGuidId>e4cf8a09-dd41-4f4e-a525-22a851dc5fa4</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='documentSection']/div[3]/button/i</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#documentSection div >> internal:has-text=&quot;Template Document from Vendor Add Document&quot;i >> internal:role=button</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>db19c560-0990-4d49-b1c8-7d97fcd02489</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>fa fa-plus me-1</value>
+      <webElementGuid>9800836f-2015-4a24-84f1-f22a6b4308da</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;documentSection&quot;)/div[@class=&quot;d-flex justify-content-between align-items-center mb-3&quot;]/button[@class=&quot;btn btn-sm btn-success btnShowModalAddCoument fw-bold&quot;]/i[@class=&quot;fa fa-plus me-1&quot;]</value>
+      <webElementGuid>8cd5ff41-5fa6-4693-9f68-b7d2f57c4d4a</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='documentSection']/div[3]/button/i</value>
+      <webElementGuid>5f7eb899-1384-4e5d-91c5-753716b0ee74</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/div/div[3]/button/i</value>
+      <webElementGuid>d1ded54a-b80a-47dd-9855-05fe90fb1bc2</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

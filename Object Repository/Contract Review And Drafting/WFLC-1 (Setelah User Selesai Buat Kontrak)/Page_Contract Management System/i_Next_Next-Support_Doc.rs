@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_Next_Next-Support_Doc</name>
+   <tag></tag>
+   <elementGuidId>d2ae1480-36bb-42fc-bdc5-9e2ac2a9082a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//form[@id='formDokumenPendukung']/div[3]/div/button/i</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#formDokumenPendukung > div.d-flex.justify-content-between.mt-3 > div > button.btn.btn-success.btnForm.nextBtn.fw-bold > i.fa.fa-chevron-circle-right</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot; Next&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>851c8b50-41e2-4ac6-9d6b-0876c6b3c76b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>fa fa-chevron-circle-right</value>
+      <webElementGuid>546d2236-4d44-4200-a0d6-e6db5eaab099</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;formDokumenPendukung&quot;)/div[@class=&quot;d-flex justify-content-between mt-3&quot;]/div[1]/button[@class=&quot;btn btn-success btnForm nextBtn fw-bold&quot;]/i[@class=&quot;fa fa-chevron-circle-right&quot;]</value>
+      <webElementGuid>ba0314e0-2e26-4acd-a738-32c33abf9231</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//form[@id='formDokumenPendukung']/div[3]/div/button/i</value>
+      <webElementGuid>455f214a-952a-4d3d-a855-61d48dbc919e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/div/button/i</value>
+      <webElementGuid>79b2a091-52bb-446e-a5b8-4ec8a09e0e92</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

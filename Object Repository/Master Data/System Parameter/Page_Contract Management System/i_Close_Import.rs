@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_Close_Import</name>
+   <tag></tag>
+   <elementGuidId>2b6ec873-6eb7-4ff5-8262-b75ff3680e48</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//form[@id='formImportExcel']/div[2]/button/i</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>i.bx.bx-x.font-size-16.align-middle.me-1</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Close&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>e8bbb307-bb8b-4bca-b188-a33b417bbd62</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>bx bx-x font-size-16 align-middle me-1</value>
+      <webElementGuid>1e0f5e7f-c528-412a-8ea8-4851acca3278</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;formImportExcel&quot;)/div[@class=&quot;modal-footer&quot;]/button[@class=&quot;btn btn-sm btn-secondary&quot;]/i[@class=&quot;bx bx-x font-size-16 align-middle me-1&quot;]</value>
+      <webElementGuid>daad4057-f594-47c8-8614-399a77ba419a</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//form[@id='formImportExcel']/div[2]/button/i</value>
+      <webElementGuid>7088bf96-799a-44e9-a63e-3b1e9ed0b7c3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//form/div[2]/button/i</value>
+      <webElementGuid>0e06d776-3157-40c5-88d8-bfd00ce3110d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

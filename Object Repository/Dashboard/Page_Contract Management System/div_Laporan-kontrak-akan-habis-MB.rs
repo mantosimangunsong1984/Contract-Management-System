@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Laporan-kontrak-akan-habis-MB</name>
+   <tag></tag>
+   <elementGuidId>89c73fcc-7e30-4f8e-944a-10d785a85099</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#apexcharts9628hje7 > div.apexcharts-toolbar</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='apexcharts9628hje7']/div[3]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>div >> internal:has-text=/^Download SVGDownload PNGDownload CSV$/ >> nth=2</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>8e3fc508-b265-4d7b-9881-673a0b84fcdb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>apexcharts-toolbar</value>
+      <webElementGuid>60a0fb3f-389f-492c-8cfe-6ac62151027a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Download SVGDownload PNGDownload CSV</value>
+      <webElementGuid>ae196c05-c7ba-4e9f-89ef-b11eeb172e47</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;apexcharts9628hje7&quot;)/div[@class=&quot;apexcharts-toolbar&quot;]</value>
+      <webElementGuid>dd61dc68-afb0-4f0a-823a-74911eae84ff</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='apexcharts9628hje7']/div[3]</value>
+      <webElementGuid>a57e3195-1584-4d65-bc7c-184f204bf21f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Jumlah Kontrak:'])[1]/following::div[5]</value>
+      <webElementGuid>e4a53daf-7997-41a2-90e2-c4ef9f75b1c0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='&lt; 60 hari'])[3]/following::div[8]</value>
+      <webElementGuid>81e0e1b1-981c-4377-b020-f2c00c11c553</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div[2]/div/div/div[3]</value>
+      <webElementGuid>10b62e43-fca1-4ae1-9c3d-b82d8773a271</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Download SVGDownload PNGDownload CSV' or . = 'Download SVGDownload PNGDownload CSV')]</value>
+      <webElementGuid>a1186508-e18e-4886-956a-118c15059dec</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

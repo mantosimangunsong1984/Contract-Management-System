@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Step 9 - Status Proses Menunggu Finalisasi Kontrak (Legal)</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>dc1c3312-b1eb-4916-ae06-c61c728f3eec</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Step 3a - Upload Dokumen Pendukung</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6f2485ac-a5ca-44bd-a37b-f899379a9ca0</testCaseGuid>
+</TestCaseEntity>

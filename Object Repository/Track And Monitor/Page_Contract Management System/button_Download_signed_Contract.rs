@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Download_signed_Contract</name>
+   <tag></tag>
+   <elementGuidId>3f4512c0-46d9-4928-89c8-b0cd3be3c837</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#btnDownloadSignedAttachment</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@id='btnDownloadSignedAttachment']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot; Download signed attachment&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>eef6b1c4-86f5-48ad-80c1-3a50334c196a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>5e406f47-9980-4ebe-a551-3d4a08ccfb9c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn btn-sm btn-warning fw-bold</value>
+      <webElementGuid>5cebb9b7-1e7e-4e2a-a313-eff0e286e98c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>btnDownloadSignedAttachment</value>
+      <webElementGuid>bb37edac-8046-4dee-8d5e-dfbcc181bb0f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                         Download signed attachment                    </value>
+      <webElementGuid>377ab160-d7f8-4b3d-809e-0282150c9a16</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;btnDownloadSignedAttachment&quot;)</value>
+      <webElementGuid>7a3ab650-6838-4503-b1c5-c24f62ebc527</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//button[@id='btnDownloadSignedAttachment']</value>
+      <webElementGuid>d38e82de-1359-4d2c-8829-2e713d7ad77d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//span[@id='buttonSectionHeader']/button[2]</value>
+      <webElementGuid>4cf72759-43df-4b41-9454-ff3f05dde01b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='K20251100049'])[1]/following::button[2]</value>
+      <webElementGuid>c581566c-1895-4a84-99b8-2193059979bc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Administrative Data &amp; Initials Monitoring'])[1]/preceding::button[2]</value>
+      <webElementGuid>9eed6fbb-a254-44b9-a5f1-5c8f24fc8fcc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Download signed attachment']/parent::*</value>
+      <webElementGuid>e7cd8ead-c572-4093-ac45-a2fdd2ac7b42</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//button[2]</value>
+      <webElementGuid>cc16a2bc-d69d-4742-ba83-c7eedcfe9171</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and @id = 'btnDownloadSignedAttachment' and (text() = '
+                         Download signed attachment                    ' or . = '
+                         Download signed attachment                    ')]</value>
+      <webElementGuid>9d8c8778-b8e8-4e83-a996-68bd2a4a93a1</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_Back to Legal</name>
+   <tag></tag>
+   <elementGuidId>1c610374-566e-42dd-b429-294d951fcd74</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>i.fa.fa-redo-alt.me-1</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@id='btnBackToLegal']/i</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot; Back to Legal&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>7047e902-bb1c-490a-89a8-32cc8d0e58fc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>fa fa-redo-alt me-1</value>
+      <webElementGuid>ceaa77f6-89a8-49cc-a7b6-d594a6cdd8e2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;btnBackToLegal&quot;)/i[@class=&quot;fa fa-redo-alt me-1&quot;]</value>
+      <webElementGuid>54ceebda-aa2a-4da0-a568-03b7315c0256</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//button[@id='btnBackToLegal']/i</value>
+      <webElementGuid>4c026f0d-0231-4f71-934e-0a57655875ca</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div/button[2]/i</value>
+      <webElementGuid>d99bfd94-1682-4818-bf1e-1adc9d7b6523</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

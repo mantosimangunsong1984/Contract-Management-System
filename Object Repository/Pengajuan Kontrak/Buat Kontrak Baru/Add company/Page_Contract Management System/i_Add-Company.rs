@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_Add-Company</name>
+   <tag></tag>
+   <elementGuidId>4df1d087-fa64-410e-9349-1276ea5fe02a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>button.btn.btn-success.add-company.fw-bold > i.fa.fa-plus-circle.me-1</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='company-data']/div/div[3]/button/i</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot; Company&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>a91f7ada-5809-4767-9055-c515e2229113</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>fa fa-plus-circle me-1</value>
+      <webElementGuid>55144ec1-eec6-4b83-911c-d50e1ce6e641</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;company-data&quot;)/div[@class=&quot;mb-3 row&quot;]/div[@class=&quot;col-sm-auto&quot;]/button[@class=&quot;btn btn-success add-company fw-bold&quot;]/i[@class=&quot;fa fa-plus-circle me-1&quot;]</value>
+      <webElementGuid>4bc6b710-50ee-4036-98db-733a3249e242</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='company-data']/div/div[3]/button/i</value>
+      <webElementGuid>59d041ab-56d8-4c9f-adef-13fc0149a146</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/div/div[3]/button/i</value>
+      <webElementGuid>b2788cc1-afc2-43ed-94f4-96329c47a2b3</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

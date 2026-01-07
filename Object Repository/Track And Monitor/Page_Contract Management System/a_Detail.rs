@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Detail</name>
+   <tag></tag>
+   <elementGuidId>fa35d5ce-c22a-4f89-9d28-c577f00d2208</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>a.btn.btn-sm.btn-info.fw-bold.w-100</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//table[@id='tableKontrak']/tbody/tr/td[10]/a</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=row[name=&quot;1 - Coba buat kontrak baru KMS 01-12-2025 31-12-2025 MMS Group Indonesia PT. KAKA SEJAHTERA  Contract Signed  Detail&quot;i] >> internal:role=link</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>dc3c7991-cb76-4650-acb8-c7eedad27427</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>https://staging-cms-lms.mmsgroup.co.id/monitoring/detail/019ac839-7754-72ab-b9c9-ed8c88a83188</value>
+      <webElementGuid>ad9d5450-0d1b-46ee-af65-5d9ddbdcccee</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn btn-sm btn-info fw-bold w-100</value>
+      <webElementGuid>b41f0e44-cfb7-4f9c-9cb2-e8717f78bdec</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                             Detail
+                        </value>
+      <webElementGuid>57c64979-8401-47fb-a9ba-fb908ebb9c83</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;tableKontrak&quot;)/tbody[1]/tr[@class=&quot;odd&quot;]/td[@class=&quot;text-center&quot;]/a[@class=&quot;btn btn-sm btn-info fw-bold w-100&quot;]</value>
+      <webElementGuid>873f1461-a27f-4199-99a9-7f34b81b1f8f</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//table[@id='tableKontrak']/tbody/tr/td[10]/a</value>
+      <webElementGuid>e28c5441-e348-4736-8002-0dab8c3e63a8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='PT. KAKA SEJAHTERA'])[1]/following::a[1]</value>
+      <webElementGuid>c1e4055e-04db-4afc-9a08-f89a34166ad5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='-'])[2]/preceding::a[1]</value>
+      <webElementGuid>c03080d9-7970-4861-ade2-5b8e052623d4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Pengajuan Kontrak UAT 26/11 (telah diperbaiki)'])[1]/preceding::a[1]</value>
+      <webElementGuid>a8d6c92e-8ed7-4cf9-aae3-f9a2313ec42c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Detail']/parent::*</value>
+      <webElementGuid>a012daf9-ae19-4296-8c13-b5f00bfee565</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>//a[contains(@href, 'https://staging-cms-lms.mmsgroup.co.id/monitoring/detail/019ac839-7754-72ab-b9c9-ed8c88a83188')]</value>
+      <webElementGuid>24a90e1e-f5a4-4c55-b344-c3867409f14b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//td[10]/a</value>
+      <webElementGuid>bb6f14da-71f9-4f5a-9051-eb19d7de32fc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = 'https://staging-cms-lms.mmsgroup.co.id/monitoring/detail/019ac839-7754-72ab-b9c9-ed8c88a83188' and (text() = '
+                             Detail
+                        ' or . = '
+                             Detail
+                        ')]</value>
+      <webElementGuid>9db18063-8e7e-4eba-bd7e-7d8f712482c6</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

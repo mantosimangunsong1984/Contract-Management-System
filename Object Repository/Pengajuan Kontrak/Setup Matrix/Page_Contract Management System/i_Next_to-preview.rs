@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_Next_to-preview</name>
+   <tag></tag>
+   <elementGuidId>9d529ba0-4652-484a-ab2b-cde3aa79d305</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//form[@id='formSetupMatrix']/div/div/button[2]/i</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#formSetupMatrix > div.d-flex.justify-content-between > div > button.btn.btn-success.btnForm.nextBtn.fw-bold > i.fa.fa-chevron-circle-right</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot; Next&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>904ecd46-a335-46c3-a4ed-df3c0ba4381a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>fa fa-chevron-circle-right</value>
+      <webElementGuid>f81197c8-d755-419d-a57b-439468e3f4bd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;formSetupMatrix&quot;)/div[@class=&quot;d-flex justify-content-between&quot;]/div[1]/button[@class=&quot;btn btn-success btnForm nextBtn fw-bold&quot;]/i[@class=&quot;fa fa-chevron-circle-right&quot;]</value>
+      <webElementGuid>de41913b-3953-400a-bc78-383b5a991c44</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//form[@id='formSetupMatrix']/div/div/button[2]/i</value>
+      <webElementGuid>22e0ce88-9283-44e4-9bb1-dc04fdd3b4b5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//form/div/div/button[2]/i</value>
+      <webElementGuid>7725c4bd-c3b9-4fe3-b3a9-50755adce96b</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

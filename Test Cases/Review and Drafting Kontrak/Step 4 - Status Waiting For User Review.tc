@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Step 4 - Status Waiting For User Review</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2bb296e6-65de-4a2a-9021-18b860d69b33</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_Disable_Sys-Param</name>
+   <tag></tag>
+   <elementGuidId>c6084f4c-4779-4155-83e5-448d961b0e69</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//table[@id='DataTables_Table_0']/tbody/tr/td[8]/button/i</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>i.bx.bxs-error.font-size-16.align-middle.me-1</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=row[name=&quot;1 CMS-DocType untuk data tipe file modul CMS Text Value : .pdf, .xls, .docx, .zip Contract Management System Iya ENABLE  Detail  Edit  Disable&quot;i] >> internal:role=button</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>b9c571f9-3358-4a51-bb12-eb9cd651dbe3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>bx bxs-error font-size-16 align-middle me-1</value>
+      <webElementGuid>ff60dff3-5d92-441b-a4d4-026896d6a7a2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;DataTables_Table_0&quot;)/tbody[1]/tr[@class=&quot;odd&quot;]/td[@class=&quot;text-center&quot;]/button[@class=&quot;btn btn-danger btn-sm&quot;]/i[@class=&quot;bx bxs-error font-size-16 align-middle me-1&quot;]</value>
+      <webElementGuid>014b69cb-0559-4338-8fa0-9ce10418aa75</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//table[@id='DataTables_Table_0']/tbody/tr/td[8]/button/i</value>
+      <webElementGuid>986d516e-671b-4a5d-a064-acc1183465fc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//td[8]/button/i</value>
+      <webElementGuid>626d241f-ff3f-4986-8bc8-ce2400f4a0dc</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_View-Doc-Contract</name>
+   <tag></tag>
+   <elementGuidId>ccc107d2-2761-4653-ae4d-a8d33f6dea2b</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#btnPreviewContractDocument</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@id='btnPreviewContractDocument']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot; View Document Contract&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>6209a418-a8a2-479c-a973-3f2e2f422b8a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>3785958a-921d-4b1d-99dd-12b4af5874ac</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn btn-sm btn-info fw-bold</value>
+      <webElementGuid>d263bd55-a99c-40c2-9e7c-031a3d8346d5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>btnPreviewContractDocument</value>
+      <webElementGuid>eb1ecef5-6d26-4692-af1b-7fe376b400c4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                         View Document Contract                    </value>
+      <webElementGuid>b43d74e6-b172-4485-8444-2bc8eeea29a2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;btnPreviewContractDocument&quot;)</value>
+      <webElementGuid>e4f9d5ee-2308-449e-a684-3ca0ace6e127</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//button[@id='btnPreviewContractDocument']</value>
+      <webElementGuid>f2e1d38d-ffbb-4257-95f5-9a8f0c1e2d6f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//span[@id='buttonSectionHeader']/button[3]</value>
+      <webElementGuid>3d40e898-7035-42d6-bd18-78ce3efcf6c4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Administrative Data &amp; Initials Monitoring'])[1]/preceding::button[1]</value>
+      <webElementGuid>c3f57ef2-c907-4fea-9aa2-9c08135a82ad</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Content'])[1]/preceding::button[2]</value>
+      <webElementGuid>43517003-caee-4b46-8f55-abb622d16a31</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='View Document Contract']/parent::*</value>
+      <webElementGuid>b81eb630-5e02-4117-90d9-bde79b7e56bb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//button[3]</value>
+      <webElementGuid>c8a34236-b47e-4b42-8478-7489b1344a0c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and @id = 'btnPreviewContractDocument' and (text() = '
+                         View Document Contract                    ' or . = '
+                         View Document Contract                    ')]</value>
+      <webElementGuid>40fc59b3-6e8a-4259-a06a-a1ed552fa8b0</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

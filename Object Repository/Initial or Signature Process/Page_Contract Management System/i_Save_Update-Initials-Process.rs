@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_Save_Update-Initials-Process</name>
+   <tag></tag>
+   <elementGuidId>2dc08cc0-0666-4525-a284-42f94705f30a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>i.fa.fa-check.me-1</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//form[@id='formUpdateProsesParaf']/div/div/div[3]/div[2]/button[2]/i</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot; Save&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>39269406-2465-437f-af23-52555641863e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>fa fa-check me-1</value>
+      <webElementGuid>5275419f-33c4-42d8-87d3-ec6ba762e6ef</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;formUpdateProsesParaf&quot;)/div[@class=&quot;row mb-3&quot;]/div[@class=&quot;col-12&quot;]/div[@class=&quot;row&quot;]/div[@class=&quot;col-12 d-flex justify-content-between&quot;]/button[@class=&quot;btn btn-sm btn-success btnForm fw-bold&quot;]/i[@class=&quot;fa fa-check me-1&quot;]</value>
+      <webElementGuid>48468389-fedd-40a5-82f0-e92042f28c90</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//form[@id='formUpdateProsesParaf']/div/div/div[3]/div[2]/button[2]/i</value>
+      <webElementGuid>f21b839b-95c3-4c1a-8e3f-04281b574fbf</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/div[2]/button[2]/i</value>
+      <webElementGuid>ed6a65e7-f60d-4151-a463-e1beaf55dd24</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

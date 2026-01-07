@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Contract</name>
+   <tag></tag>
+   <elementGuidId>0ffdf17b-a643-48f3-bce0-6d0dd27e9016</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>a.nav-link.fw-semibold.text-danger.d-flex.align-items-center</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//a[@onclick=&quot;showReporting('01993169-88b8-7124-aa9b-efd287a937f6')&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot; Contract&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>262543ce-fff4-4282-9e5e-823ea45b2c7e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>#contract</value>
+      <webElementGuid>7c317e3f-415f-48da-b28e-3edf26c6fa1d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>onclick</name>
+      <type>Main</type>
+      <value>showReporting('01993169-88b8-7124-aa9b-efd287a937f6')</value>
+      <webElementGuid>cd46dfb6-d6b0-4c83-83b0-000facb65c2c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>nav-link fw-semibold text-danger d-flex align-items-center</value>
+      <webElementGuid>2d27c26e-ead3-486e-9160-2b5f90ba722e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                                            
+                                            Contract
+                                        </value>
+      <webElementGuid>9805cb74-6c85-4327-9e50-9321d95d1b80</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;TableOfContents&quot;)/ul[@class=&quot;nav flex-column&quot;]/li[@class=&quot;nav-item mb-2&quot;]/a[@class=&quot;nav-link fw-semibold text-danger d-flex align-items-center&quot;]</value>
+      <webElementGuid>c8273d56-5eb7-4d88-959c-5b2696f72e07</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//a[@onclick=&quot;showReporting('01993169-88b8-7124-aa9b-efd287a937f6')&quot;]</value>
+      <webElementGuid>4d625f4a-66cf-41b8-9c23-ed8aa53de531</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//nav[@id='TableOfContents']/ul/li/a</value>
+      <webElementGuid>609746bf-029f-4cfd-a6c2-09bb31d5f2b5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Detail Reporting'])[1]/following::a[1]</value>
+      <webElementGuid>adefc413-8428-4c45-9944-9ec754202a91</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Please select a report from the list'])[1]/preceding::a[2]</value>
+      <webElementGuid>f720a609-eaf3-4f66-a1e0-2bd986541c32</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Contract']/parent::*</value>
+      <webElementGuid>abeddc1a-b346-44ce-a051-c22624efb693</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>//a[contains(@href, '#contract')]</value>
+      <webElementGuid>3b95cec4-5c0e-44e6-81c7-570c1f84e04b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//nav/ul/li/a</value>
+      <webElementGuid>742e3986-5a31-4a21-82fa-572e2e74cf5f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '#contract' and (text() = '
+                                            
+                                            Contract
+                                        ' or . = '
+                                            
+                                            Contract
+                                        ')]</value>
+      <webElementGuid>a650c75f-ed1f-46e0-9009-244251dafda0</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

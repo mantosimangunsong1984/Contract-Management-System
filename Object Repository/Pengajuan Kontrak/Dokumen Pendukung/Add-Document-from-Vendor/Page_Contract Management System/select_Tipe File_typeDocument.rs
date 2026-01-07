@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_Tipe File_typeDocument</name>
+   <tag></tag>
+   <elementGuidId>458631f3-6439-4835-9c6f-63440b3bc4f3</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#typeDocument</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='typeDocument']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;Tipe File&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>d6f41384-e3aa-4326-ad9f-46abc4897ac7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-select</value>
+      <webElementGuid>0f6aebde-c91c-4e28-bca0-f5351322be1c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>typeDocument</value>
+      <webElementGuid>95ac6b99-3fa6-455b-ac62-100715b8d356</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                            -- Pilih tipe file --
+                                                            pdf
+                                                            xls
+                                                            docx
+                                                            zip
+                                                    </value>
+      <webElementGuid>7cd47548-7ce4-45c1-9912-7ddeec30b582</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;typeDocument&quot;)</value>
+      <webElementGuid>82c9fb51-d8aa-44c1-91e4-b2c5fbcb9c9e</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='typeDocument']</value>
+      <webElementGuid>1ac496de-3e7d-4613-ad3f-bcbf94c932d9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='modalContent']/labe/select</value>
+      <webElementGuid>1b25814a-cda8-4db2-868d-99f7c50d91c3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Tipe File'])[1]/following::select[1]</value>
+      <webElementGuid>4a9c717f-cecb-482e-a5f4-d09ec9845fd6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Simpan'])[3]/preceding::select[1]</value>
+      <webElementGuid>ad0e5c77-7786-4c21-91b6-27b084e35ce7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//select</value>
+      <webElementGuid>4812a363-9904-4c05-9988-b7a0f6b0c3be</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'typeDocument' and (text() = '
+                            -- Pilih tipe file --
+                                                            pdf
+                                                            xls
+                                                            docx
+                                                            zip
+                                                    ' or . = '
+                            -- Pilih tipe file --
+                                                            pdf
+                                                            xls
+                                                            docx
+                                                            zip
+                                                    ')]</value>
+      <webElementGuid>d802c303-b9b0-4fbe-8f12-4deed4bc743b</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

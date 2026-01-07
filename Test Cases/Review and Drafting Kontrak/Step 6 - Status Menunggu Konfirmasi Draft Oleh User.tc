@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Step 6 - Status Menunggu Konfirmasi Draft Oleh User</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>eea14eed-7784-48b5-b30a-2b0fe07f4de0</testCaseGuid>
+</TestCaseEntity>

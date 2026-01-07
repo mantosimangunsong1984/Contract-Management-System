@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Next-to-Preview</name>
+   <tag></tag>
+   <elementGuidId>ffe01ff9-5786-403a-a7b2-2697dc3780d5</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#formSetupMatrix > div.d-flex.justify-content-between > div > button.btn.btn-success.btnForm.nextBtn.fw-bold</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>(//button[@type='button'])[22]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot; Next&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>27ac344c-48b9-4040-8c3d-6f33dbc00c3d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>abb5df41-2ed6-4eb3-b541-958419af5895</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn btn-success btnForm nextBtn fw-bold</value>
+      <webElementGuid>bae2afcb-6d82-41ff-89af-4697d523922b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>onclick</name>
+      <type>Main</type>
+      <value>checkSetupMatrixForNextStep()</value>
+      <webElementGuid>0476e625-fec8-4337-bc97-edbc6976ee71</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                        
+                        Next
+                    </value>
+      <webElementGuid>83ec680a-8807-4274-a9d8-166f288fc465</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;formSetupMatrix&quot;)/div[@class=&quot;d-flex justify-content-between&quot;]/div[1]/button[@class=&quot;btn btn-success btnForm nextBtn fw-bold&quot;]</value>
+      <webElementGuid>e114324c-5d19-4993-9f31-790cadb33da1</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>(//button[@type='button'])[22]</value>
+      <webElementGuid>c4ea94e0-8cdd-4be7-b9ff-3908f4c7fc14</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//form[@id='formSetupMatrix']/div/div/button[2]</value>
+      <webElementGuid>a9f71222-0297-415b-a032-0bc3766f0be0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Upload Supporting Documents'])[1]/preceding::button[1]</value>
+      <webElementGuid>e38d7af1-22fd-4b5b-8d21-ac917c7dfe20</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Supporting Document'])[1]/preceding::button[2]</value>
+      <webElementGuid>262f579f-1447-4d21-a40c-be2e61292f93</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//form/div/div/button[2]</value>
+      <webElementGuid>58aa0911-d68a-430e-a6dc-e2ee886c574c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = '
+                        
+                        Next
+                    ' or . = '
+                        
+                        Next
+                    ')]</value>
+      <webElementGuid>f39d8dd2-87da-47bf-9a64-33c0fb1ee9c4</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

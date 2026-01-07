@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_File Type_typeDocument</name>
+   <tag></tag>
+   <elementGuidId>1e9c3ad0-dd0d-429c-b71c-a272219fe84b</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#typeDocument</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='typeDocument']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;File Type&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>3c8ef65d-eeb3-48de-a6b4-fb4c42b79fe1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-select</value>
+      <webElementGuid>24dd8419-8521-4e6e-a934-067787ed0f94</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>typeDocument</value>
+      <webElementGuid>89735d1a-68d8-4180-986f-b53010b5bf43</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                            -- Choose file type --
+                                                            pdf
+                                                            xls
+                                                            docx
+                                                            zip
+                                                    </value>
+      <webElementGuid>9927420e-57f1-4a20-a186-f2fe9731cf09</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[@class=&quot;modal-open&quot;]/div[@id=&quot;modalAddDok&quot;]/div[@class=&quot;modal-dialog modal-md&quot;]/div[@class=&quot;modal-content&quot;]/div[@class=&quot;modal-body&quot;]/form[@id=&quot;formModalAddDocument&quot;]/div[@id=&quot;modalContent&quot;]/labe[1]/select[@id=&quot;typeDocument&quot;]</value>
+      <webElementGuid>8c3f6ba5-cb3e-4fb4-bdfb-f99a16e2c05b</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='typeDocument']</value>
+      <webElementGuid>2d477763-6458-4392-bcdc-b88a3b4abb97</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='modalContent']/labe/select</value>
+      <webElementGuid>2e56c4ee-1237-4745-96c0-15b3bfb95bfe</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='File Type'])[1]/following::select[1]</value>
+      <webElementGuid>3d6bcee1-9e7a-40ea-aacd-289bf73478b7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Save'])[3]/preceding::select[1]</value>
+      <webElementGuid>04559914-c1e2-4ca7-acf2-ba89e97f56fc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Browse From Contract Repository'])[2]/preceding::select[1]</value>
+      <webElementGuid>6177e2fc-79ab-41d0-a248-d758878be637</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//labe/select</value>
+      <webElementGuid>24276364-ebb1-45fe-9dd8-7bba24f5880b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'typeDocument' and (text() = '
+                            -- Choose file type --
+                                                            pdf
+                                                            xls
+                                                            docx
+                                                            zip
+                                                    ' or . = '
+                            -- Choose file type --
+                                                            pdf
+                                                            xls
+                                                            docx
+                                                            zip
+                                                    ')]</value>
+      <webElementGuid>66015a59-f24c-4c92-8b2f-e8a79f908b89</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

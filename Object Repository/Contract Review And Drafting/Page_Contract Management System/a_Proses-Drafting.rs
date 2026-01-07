@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Proses-Drafting</name>
+   <tag></tag>
+   <elementGuidId>37ad11b3-ac1e-42a7-b0bb-ddbedc15ba41</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>a.btn.btn-info.btn-sm.fw-bold.w-100</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//table[@id='tableKontrak']/tbody/tr[3]/td[10]/a</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=row[name=&quot;3 - Testing Duplicate Position KMS 09-10-2025 09-10-2025 Corn Indo PT Alfahuma  Proses Drafting  Process&quot;i] >> internal:role=link</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>5230dc54-bd1a-4b42-a10d-2574cdc54360</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn btn-info btn-sm fw-bold w-100</value>
+      <webElementGuid>90b9083d-982a-456f-a4ba-cca753b90ae5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>https://dev-lms.mmsgroup.co.id/cms/review-drafting-kontrak/drafting-kontrak/0199c6c5-f05d-72f0-91ea-ba3530bf9a57</value>
+      <webElementGuid>98ba954f-86b0-45cc-ae96-5ce163c07adc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                         Process
+                    </value>
+      <webElementGuid>269de1aa-0e54-4ac1-98b9-97bda99f0140</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;tableKontrak&quot;)/tbody[1]/tr[@class=&quot;odd&quot;]/td[@class=&quot;text-center&quot;]/a[@class=&quot;btn btn-info btn-sm fw-bold w-100&quot;]</value>
+      <webElementGuid>af6f02e8-cc8b-43af-b973-b9cd40231883</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//table[@id='tableKontrak']/tbody/tr[3]/td[10]/a</value>
+      <webElementGuid>58de7170-6095-4898-a3da-367d0b92c11f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='PT Alfahuma'])[3]/following::a[1]</value>
+      <webElementGuid>2e8997f3-4633-4bb1-9775-40f31565a8cd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='-'])[4]/preceding::a[1]</value>
+      <webElementGuid>b4c13807-cdcc-4d8f-add7-ad8f5fd67ad1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Test Approcal 25/10'])[1]/preceding::a[1]</value>
+      <webElementGuid>576dbacd-8176-4b81-ab0b-f186be509511</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Process']/parent::*</value>
+      <webElementGuid>e653791d-75e6-4329-bb56-143bf3d92e5e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>//a[contains(@href, 'https://dev-lms.mmsgroup.co.id/cms/review-drafting-kontrak/drafting-kontrak/0199c6c5-f05d-72f0-91ea-ba3530bf9a57')]</value>
+      <webElementGuid>1b555bd4-0229-4a96-a117-42ec15006f90</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//td[10]/a</value>
+      <webElementGuid>bcd3e430-6515-45fc-ad75-09520c182057</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = 'https://dev-lms.mmsgroup.co.id/cms/review-drafting-kontrak/drafting-kontrak/0199c6c5-f05d-72f0-91ea-ba3530bf9a57' and (text() = '
+                         Process
+                    ' or . = '
+                         Process
+                    ')]</value>
+      <webElementGuid>bef4f1fd-e217-4019-bc06-8a4620b0cfda</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

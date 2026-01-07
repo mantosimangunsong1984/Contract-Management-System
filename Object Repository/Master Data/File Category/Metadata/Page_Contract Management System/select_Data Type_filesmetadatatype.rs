@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_Data Type_filesmetadatatype</name>
+   <tag></tag>
+   <elementGuidId>5f4e9ac4-8821-4e01-b3b6-1d2058c093ba</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='filesmetadatatype']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#filesmetadatatype</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;Data Type&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>d0d2aa16-4812-4583-8c09-6801fbf127c9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>filesmetadatatype</value>
+      <webElementGuid>8d39b9fc-10c4-4267-b9ab-e83f76717da2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>filesmetadatatype</value>
+      <webElementGuid>fc65d85f-8f5f-4861-aaec-95c0d99419df</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-select</value>
+      <webElementGuid>1297c2f5-486f-4f27-b6b1-813e7c8dddba</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                                    -- Choose Type --
+                                    Text
+                                    Options
+                                </value>
+      <webElementGuid>8e7164cd-35f2-4a09-b334-eef89f718cdd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;filesmetadatatype&quot;)</value>
+      <webElementGuid>34a28bb5-77b8-49c9-a4dd-a2d1ba6c8476</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='filesmetadatatype']</value>
+      <webElementGuid>ca411f96-37f3-48f5-bbc0-fbbcacdee2e0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//form[@id='formmodalSetMetadata']/div/div[2]/div/select</value>
+      <webElementGuid>4d3b9403-f337-4bc7-9568-6f6753081ca0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Data Type'])[1]/following::select[1]</value>
+      <webElementGuid>ba462853-9941-4e74-97ad-2ad0b5b0810b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Name'])[1]/following::select[1]</value>
+      <webElementGuid>9cf0827c-953e-4abe-bbe2-f5de7d207e00</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Is Required?'])[1]/preceding::select[1]</value>
+      <webElementGuid>f97e187d-a834-4f80-bdf2-9131a9bd371e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Yes'])[1]/preceding::select[1]</value>
+      <webElementGuid>3fabeccd-eb6a-4740-bbee-b02b384ed59f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/select</value>
+      <webElementGuid>e3f49ac8-876f-4dba-9032-c167842a4726</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@name = 'filesmetadatatype' and @id = 'filesmetadatatype' and (text() = '
+                                    -- Choose Type --
+                                    Text
+                                    Options
+                                ' or . = '
+                                    -- Choose Type --
+                                    Text
+                                    Options
+                                ')]</value>
+      <webElementGuid>99188d25-12ba-4a76-b0a5-7d93dc77fe1e</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
